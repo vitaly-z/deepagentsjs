@@ -1,5 +1,11 @@
 # deepagents
 
+## 1.17.3
+
+### Patch Changes
+
+- [#1136](https://github.com/langchain-ai/deepagentsjs/pull/1136) [`147e3fc`](https://github.com/langchain-ai/deepagentsjs/commit/147e3fc9c89adf1a7adf4b97c0ed7fd599db4311) Thanks [@hntrl](https://github.com/hntrl)! - Write the first summarization history file without trying to download it first. Later summaries still append to the same session's history.
+
 ## 1.17.2
 
 ### Patch Changes
